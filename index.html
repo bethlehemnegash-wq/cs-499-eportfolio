@@ -10,6 +10,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -96,6 +100,26 @@ h3 {
     background: #00558c;
 }
 
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    margin: 20px 0;
+    background: #000;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
 footer {
     background: #003262;
     color: white;
@@ -105,10 +129,6 @@ footer {
 
 footer a {
     color: #FDB515;
-}
-
-html {
-    scroll-behavior: smooth;
 }
 
 @media (max-width: 600px) {
@@ -171,12 +191,25 @@ html {
     <h2>Code Review</h2>
 
     <p>
-        This code review evaluates the original functionality of my three selected artifacts, identifies areas for improvement, and explains the proposed enhancements. The review also connects each enhancement to the CS 499 course outcomes.
+        This code review evaluates the original functionality of my three selected artifacts, identifies technical limitations, and explains the proposed enhancements. The review also connects each enhancement to the CS 499 course outcomes.
     </p>
 
-    <!-- Insert code review video link here -->
+    <div class="video-container">
+        <iframe
+            src="https://www.youtube.com/embed/eKy5HACqw9o"
+            title="CS 499 Code Review - Bethlehem Negash"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
 
-    <p>Video link pending.</p>
+    <a class="button"
+       href="https://youtu.be/eKy5HACqw9o"
+       target="_blank"
+       rel="noopener noreferrer">
+        Watch Code Review on YouTube
+    </a>
 </section>
 
 <section id="software">
@@ -204,6 +237,12 @@ html {
 
     <p>
         <strong>Course Outcomes:</strong> 3 and 4
+    </p>
+
+    <h3>Testing and Results</h3>
+
+    <p>
+        The enhanced application compiled successfully using Gradle. Testing included adding, updating, and deleting weight entries and rejecting invalid negative weight values. Future improvements include stronger authentication and user-specific data protection.
     </p>
 
     <a class="button" href="software-design/CS360-Orginal%20File%20zip.zip">
@@ -246,6 +285,12 @@ html {
         <strong>Course Outcomes:</strong> 1, 2, and 3
     </p>
 
+    <h3>Testing and Results</h3>
+
+    <p>
+        During a preliminary 20-epoch comparison, the enhanced agent increased its success rate from 35% to 50%. Execution time decreased from 41.7 seconds to 30.3 seconds, representing a 27.3% reduction. Additional testing is necessary to evaluate long-term performance and convergence.
+    </p>
+
     <a class="button" href="algorithms/CS370-Original.zip">
         Original Artifact
     </a>
@@ -274,7 +319,7 @@ html {
         <li>Improved database query functionality.</li>
         <li>Enhanced input validation and error handling.</li>
         <li>Improved database organization and maintainability.</li>
-        <li>Added support for more secure credential management.</li>
+        <li>Added support for environment-based credential management.</li>
         <li>Improved safeguards for database operations.</li>
     </ul>
 
@@ -284,6 +329,12 @@ html {
 
     <p>
         <strong>Course Outcomes:</strong> 3, 4, and 5
+    </p>
+
+    <h3>Testing and Results</h3>
+
+    <p>
+        Database testing included create, read, update, and delete operations. Python syntax verification was completed successfully. Additional authenticated testing and performance benchmarking remain opportunities for future improvement.
     </p>
 
     <a class="button" href="databases/CS340-Original.zip">
@@ -299,10 +350,18 @@ html {
     </a>
 </section>
 
+<section id="acknowledgment">
+    <h2>AI Use Acknowledgment</h2>
+
+    <p>
+        OpenAI ChatGPT was used to assist with technical troubleshooting, documentation, writing refinement, and the organization and development of this ePortfolio website.
+    </p>
+</section>
+
 </main>
 
 <footer>
-    <p>Bethlehem Negash | 2026</p>
+    <p><strong>Bethlehem Negash | 2026</strong></p>
 
     <p>
         Southern New Hampshire University<br>
@@ -310,16 +369,21 @@ html {
         Concentration in Project Management
     </p>
 
-    <a href="https://www.linkedin.com/in/bethlehem-negash-41b0411b2/">
+    <a href="https://www.linkedin.com/in/bethlehem-negash-41b0411b2/"
+       target="_blank"
+       rel="noopener noreferrer">
         LinkedIn
     </a>
 
     |
 
-    <a href="https://github.com/bethlehemnegash-wq">
+    <a href="https://github.com/bethlehemnegash-wq"
+       target="_blank"
+       rel="noopener noreferrer">
         GitHub
     </a>
 </footer>
 
 </body>
 </html>
+
